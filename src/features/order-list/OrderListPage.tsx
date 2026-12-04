@@ -1,7 +1,12 @@
 import { useState } from "react";
 import { Link } from "react-router";
 import { site } from "../../config/site";
-import { buildOrderMailto, buildOrderRequestText } from "../../shared/order/order-text";
+import {
+  buildOrderMailto,
+  buildOrderRequestText,
+  lineFromPrintedSize,
+  mailtoMayBeTooLong,
+} from "../../shared/order/order-text";
 import { useOrder } from "../../shared/order/useOrder";
 import { Placeholder } from "../../shared/ui/Placeholder";
 import { usePageTitle } from "../../shared/ui/usePageTitle";
@@ -12,12 +17,7 @@ export function OrderListPage() {
   const [copyStatus, setCopyStatus] = useState("");
 
   const body = buildOrderRequestText({
-    lines: lines.map((line) => ({
-      name: line.product.name,
-      sizeLabel: line.size.hook,
-      quantity: line.quantity,
-      printedPrice: line.printed,
-    })),
+    lines: lines.map((line) => lineFromPrintedSize(line.product.name, line.size, line.quantity)),
     customerName: draft.customerName,
     shipToCountry: draft.shipToCountry,
   });
@@ -27,6 +27,7 @@ export function OrderListPage() {
     body,
   });
   const hasItems = lines.length > 0;
+  const mailtoTooLong = mailtoMayBeTooLong(mailto);
 
   async function copyForInstagram() {
     try {
@@ -128,6 +129,12 @@ export function OrderListPage() {
       </div>
 
       <div className="order-actions form-block">
+        {mailtoTooLong ? (
+          <p data-testid="mailto-length-notice">
+            This email link is long. Some mail apps cut it off — use Copy for Instagram DM if the
+            message does not open in full.
+          </p>
+        ) : null}
         {hasItems ? (
           <a className="button" data-testid="email-order" href={mailto}>
             Email order request
@@ -155,10 +162,14 @@ export function OrderListPage() {
       <p className="status" role="status" data-testid="copy-status">
         {copyStatus}
       </p>
-      <p className="order-text-label" id="order-text-label">
-        Request text
-      </p>
-      <pre className="order-text" data-testid="order-text" aria-labelledby="order-text-label">{body}</pre>
+      <section aria-labelledby="order-text-label">
+        <p className="order-text-label" id="order-text-label">
+          Request text
+        </p>
+        <pre className="order-text" data-testid="order-text">
+          {body}
+        </pre>
+      </section>
     </div>
   );
 }

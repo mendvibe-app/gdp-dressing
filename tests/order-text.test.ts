@@ -6,6 +6,7 @@ import {
   buildOrderMailto,
   buildOrderRequestText,
   lineFromPrintedSize,
+  mailtoMayBeTooLong,
 } from "../src/shared/order/order-text";
 
 describe("order request text", () => {
@@ -36,7 +37,11 @@ describe("order request text", () => {
     expect(text).toContain("Name: Ada Lovelace");
     expect(text).toContain("Ship-to country: Italy");
     expect(text).toContain(`1. Ultimate Candy | # 01 | qty 2 | ${mismatched.printed}`);
-    expect(text).toContain(`2. Half & Half | # 01 | qty 1 | ${ditto.printed}`);
+    expect(ditto.note).toBeTruthy();
+    expect(text).toContain(
+      `2. Half & Half | # 01 | qty 1 | ${ditto.printed} — ${ditto.note}`,
+    );
+    expect(text).toContain(ditto.printed);
     expect(text).toContain(`3. Mahi Mahi | (no hook size) | qty 1 | ${frameSize.printed}`);
     expect(text).not.toContain("28");
     expect(text.toLowerCase()).not.toContain("estimate");
@@ -62,6 +67,29 @@ describe("order request text", () => {
     expect(text).toContain("Name: \n");
     expect(text).toContain("Ship-to country: \n");
     expect(text).toContain("(none)");
+  });
+
+  it("leaves a non-ditto printed price unchanged and flags long mailto links", () => {
+    const candy = getProduct("ultimate-candy");
+    const row = candy?.sizes.find((size) => size.hook === "# 01" && !size.same_as_previous);
+    expect(row).toBeTruthy();
+    if (!candy || !row) return;
+
+    const text = buildOrderRequestText({
+      customerName: "Ada",
+      shipToCountry: "Italy",
+      lines: [lineFromPrintedSize(candy.name, row, 1)],
+    });
+    const itemLine = text.split("\n").find((line) => line.startsWith("1. "));
+    expect(itemLine).toBe(`1. ${candy.name} | ${row.hook} | qty 1 | ${row.printed}`);
+
+    const href = buildOrderMailto({
+      to: site.orderEmail,
+      subject: site.orderSubject,
+      body: text,
+    });
+    expect(mailtoMayBeTooLong(href)).toBe(false);
+    expect(mailtoMayBeTooLong(`${href}${"x".repeat(1800)}`)).toBe(true);
   });
 });
 

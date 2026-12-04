@@ -59,6 +59,7 @@ Routes use the hash, so the address looks like `/#/order`. Selectors are `data-t
 - `customer-name`, `ship-country`
 - `ordering-placeholder-order`, `shipping-placeholder-order`
 - `email-order` — `mailto:giannidepace@gmail.com` with subject and body
+- `mailto-length-notice` — shown when that mailto URL is longer than 1800 characters; the link stays
 - `copy-instagram` — copies the same text
 - `instagram-link` — the placeholder handle
 - `copy-status`

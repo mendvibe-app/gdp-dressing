@@ -23,4 +23,4 @@ Enforced by `eslint-plugin-boundaries` (`boundaries/dependencies`, default disal
 
 ## Catalog values
 
-Do not edit names, colors, hook sizes, notes, or `printed` prices to fix spelling, ditto marks, or EUR/USD mismatches. The price on screen and in the order request is `sizes[].printed`. A missing color list stays missing (`Ask Giovanni` on a fly, nothing on a frame).
+Do not edit names, colors, hook sizes, notes, or `printed` prices to fix spelling, ditto marks, or EUR/USD mismatches. The price on screen and in the order request is `sizes[].printed`. On a ditto row (`same_as_previous`), the request keeps that printed string and appends the stored size note after it. A missing color list stays missing (`Ask Giovanni` on a fly, nothing on a frame).

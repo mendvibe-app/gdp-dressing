@@ -8,7 +8,19 @@ export type OrderLineInput = {
   sizeLabel: string | null;
   quantity: number;
   printedPrice: string;
+  /**
+   * Stored sheet note for a ditto price row. The printed price stays verbatim;
+   * the note is appended so a bare ditto mark is not the only price Giovanni sees.
+   */
+  note?: string | null;
 };
+
+/** Some mail apps drop or truncate mailto links around this length. */
+export const MAILTO_LENGTH_NOTICE = 1800;
+
+export function mailtoMayBeTooLong(href: string, limit = MAILTO_LENGTH_NOTICE): boolean {
+  return href.length > limit;
+}
 
 export function lineFromPrintedSize(
   name: string,
@@ -20,6 +32,7 @@ export function lineFromPrintedSize(
     sizeLabel: size.hook,
     quantity,
     printedPrice: printedPrice(size),
+    note: size.same_as_previous ? size.note : null,
   };
 }
 
@@ -30,7 +43,8 @@ export function buildOrderRequestText(args: {
 }): string {
   const itemLines = args.lines.map((line, index) => {
     const size = line.sizeLabel ?? "(no hook size)";
-    return `${index + 1}. ${line.name} | ${size} | qty ${line.quantity} | ${line.printedPrice}`;
+    const price = line.note ? `${line.printedPrice} — ${line.note}` : line.printedPrice;
+    return `${index + 1}. ${line.name} | ${size} | qty ${line.quantity} | ${price}`;
   });
 
   return [
