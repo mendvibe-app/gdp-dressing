@@ -1,0 +1,4109 @@
+{
+  "catalog_id": "gdp-dressing-2026",
+  "brand": {
+    "name": "GDP DRESSING",
+    "owner_name": "Giovanni De Pace",
+    "email": "giannidepace@gmail.com",
+    "instagram_handle": "UNKNOWN",
+    "website": "UNKNOWN",
+    "phone": "UNKNOWN",
+    "ordering_info": "UNKNOWN",
+    "shipping_info": "UNKNOWN",
+    "logos": {
+      "sw_logo": "brand/gdp-dressing-sw-logo.png",
+      "wordmark": "brand/gdp-dressing-wordmark.png",
+      "fw_logo": "brand/gdp-dressing-fw-logo.png"
+    }
+  },
+  "counts": {
+    "products": 71,
+    "flies": 61,
+    "frames": 10,
+    "categories": [
+      {
+        "category": "SW generic Flies",
+        "count": 18,
+        "flies": 18,
+        "frames": 0
+      },
+      {
+        "category": "SW Flats Flies",
+        "count": 14,
+        "flies": 14,
+        "frames": 0
+      },
+      {
+        "category": "SW Flies",
+        "count": 6,
+        "flies": 6,
+        "frames": 0
+      },
+      {
+        "category": "SW Specific Flies",
+        "count": 15,
+        "flies": 15,
+        "frames": 0
+      },
+      {
+        "category": "FRAMES",
+        "count": 10,
+        "flies": 0,
+        "frames": 10
+      },
+      {
+        "category": "FW Flies",
+        "count": 8,
+        "flies": 8,
+        "frames": 0
+      }
+    ]
+  },
+  "weak_photos": [
+    {
+      "id": "uc-popp",
+      "name": "UC Popp",
+      "reason": "weak-overexposed",
+      "source_pixels": "1000x751",
+      "highlight_clip_pct": 79.48,
+      "source_file": "2 SW generic Flies 2026.pdf",
+      "page": 11
+    },
+    {
+      "id": "merkin-crab",
+      "name": "Merkin Crab",
+      "reason": "weak-low-res",
+      "source_pixels": "468x465",
+      "highlight_clip_pct": 0.1,
+      "source_file": "3 SW Flats Flies 2026.pdf",
+      "page": 4
+    },
+    {
+      "id": "u-c-jungle-popp",
+      "name": "U.C. Jungle Popp",
+      "reason": "weak-low-res",
+      "source_pixels": "556x587",
+      "highlight_clip_pct": 0.0,
+      "source_file": "9 FW Flies 2026.pdf",
+      "page": 3
+    },
+    {
+      "id": "howy-popp",
+      "name": "Howy Popp",
+      "reason": "weak-low-res",
+      "source_pixels": "479x571",
+      "highlight_clip_pct": 5.38,
+      "source_file": "9 FW Flies 2026.pdf",
+      "page": 4
+    },
+    {
+      "id": "howy-popp-articulated",
+      "name": "Howy Popp Articulated",
+      "reason": "weak-low-res",
+      "source_pixels": "464x584",
+      "highlight_clip_pct": 33.84,
+      "source_file": "9 FW Flies 2026.pdf",
+      "page": 5
+    },
+    {
+      "id": "fd-jungle",
+      "name": "FD Jungle",
+      "reason": "weak-low-res",
+      "source_pixels": "505x379",
+      "highlight_clip_pct": 0.04,
+      "source_file": "9 FW Flies 2026.pdf",
+      "page": 9
+    }
+  ],
+  "products": [
+    {
+      "id": "ultimate-candy",
+      "category": "SW generic Flies",
+      "category_id": "sw-generic",
+      "item_type": "fly",
+      "name": "Ultimate Candy",
+      "colors": [
+        "all white",
+        "Eel",
+        "blue Mackerel",
+        "green mackerel",
+        "Hot orange / white",
+        "olive / white",
+        "Tan / white",
+        "Pink / white",
+        "Mullet",
+        "Fl. Yellow / White",
+        "Purple / fucsia / white",
+        "Chartreuse / white",
+        "Black",
+        "Fire Tiger"
+      ],
+      "sizes": [
+        {
+          "hook": "# 04",
+          "eur": 10,
+          "usd": 10,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 04     10 Euros / 10 USD"
+        },
+        {
+          "hook": "# 02",
+          "eur": 12,
+          "usd": 12,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 02     12 Euros / 12 USD"
+        },
+        {
+          "hook": "# 01",
+          "eur": 14,
+          "usd": 15,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 01     14 Euros / 15 USD"
+        },
+        {
+          "hook": "# 1/0",
+          "eur": 16,
+          "usd": 18,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 1/0    16 Euros / 18 USD"
+        },
+        {
+          "hook": "# 2/0",
+          "eur": 20,
+          "usd": 20,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 2/0    20 Euros / 20 USD"
+        }
+      ],
+      "notes": [],
+      "source_file": "1 SW generic Flies 2026.pdf",
+      "page": 3,
+      "image": "images/ultimate-candy.jpg",
+      "thumb": "images/ultimate-candy-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 729,
+        "height": 971,
+        "source_width": 729,
+        "source_height": 971,
+        "highlight_clip_pct": 0.0,
+        "chosen_from": "extract"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "ultimate-candy-jig",
+      "category": "SW generic Flies",
+      "category_id": "sw-generic",
+      "item_type": "fly",
+      "name": "Ultimate Candy Jig",
+      "colors": [
+        "all white",
+        "Eel",
+        "blue Mackerel",
+        "green mackerel",
+        "Hot orange / white",
+        "olive / white",
+        "Tan / white",
+        "Pink / white",
+        "Mullet",
+        "Fl. Yellow / White",
+        "Purple / fucsia / white",
+        "Chartreuse / white",
+        "Black",
+        "Fire Tiger"
+      ],
+      "sizes": [
+        {
+          "hook": "# 04 / 02",
+          "eur": 12,
+          "usd": 12,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 04 / 02 12 Euros / 12 USD"
+        },
+        {
+          "hook": "# 01",
+          "eur": 14,
+          "usd": 14,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 01      14 Euros / 14 USD"
+        },
+        {
+          "hook": "# 1/0",
+          "eur": 16,
+          "usd": 16,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 1/0     16 Euros / 16 USD"
+        },
+        {
+          "hook": "# 2/0",
+          "eur": 20,
+          "usd": 20,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 2/0     20 Euros / 20 USD"
+        }
+      ],
+      "notes": [],
+      "source_file": "1 SW generic Flies 2026.pdf",
+      "page": 4,
+      "image": "images/ultimate-candy-jig.jpg",
+      "thumb": "images/ultimate-candy-jig-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 928,
+        "height": 696,
+        "source_width": 928,
+        "source_height": 696,
+        "highlight_clip_pct": 33.92,
+        "chosen_from": "extract"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "ultimate-candy-jig-ultra-deep",
+      "category": "SW generic Flies",
+      "category_id": "sw-generic",
+      "item_type": "fly",
+      "name": "Ultimate Candy Jig Ultra Deep",
+      "colors": [
+        "all white",
+        "Eel",
+        "blue Mackerel",
+        "green mackerel",
+        "Hot orange / white",
+        "olive / white",
+        "Tan / white",
+        "Pink / white",
+        "Mullet",
+        "Fl. Yellow / White",
+        "Purple / fucsia / white",
+        "Chartreuse / white",
+        "Black",
+        "Fire Tiger"
+      ],
+      "sizes": [
+        {
+          "hook": "# 04 / 02",
+          "eur": 13,
+          "usd": 13,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 04 / 02 13 Euros / 13 USD"
+        },
+        {
+          "hook": "# 01",
+          "eur": 15,
+          "usd": 15,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 01      15 Euros / 15 USD"
+        },
+        {
+          "hook": "# 1/0",
+          "eur": 18,
+          "usd": 18,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 1/0     18 Euros / 18 USD"
+        },
+        {
+          "hook": "# 2/0",
+          "eur": 21,
+          "usd": 21,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 2/0     21 Euros / 21 USD"
+        }
+      ],
+      "notes": [],
+      "source_file": "1 SW generic Flies 2026.pdf",
+      "page": 5,
+      "image": "images/ultimate-candy-jig-ultra-deep.jpg",
+      "thumb": "images/ultimate-candy-jig-ultra-deep-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 1351,
+        "height": 1014,
+        "source_width": 1351,
+        "source_height": 1014,
+        "highlight_clip_pct": 24.91,
+        "chosen_from": "extract"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "uc-wiggle-tail",
+      "category": "SW generic Flies",
+      "category_id": "sw-generic",
+      "item_type": "fly",
+      "name": "UC Wiggle Tail",
+      "colors": [
+        "all white",
+        "Hot orange / white",
+        "olive / white",
+        "Tan / white",
+        "Pink / white",
+        "Mullet",
+        "Fl. Yellow / White",
+        "Chartreuse / white",
+        "Black"
+      ],
+      "sizes": [
+        {
+          "hook": "# 04 / 02",
+          "eur": 10,
+          "usd": 10,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 04 / 02 10 Euros / 10 USD"
+        },
+        {
+          "hook": "# 01",
+          "eur": 12,
+          "usd": 12,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 01      12 Euros / 12 USD"
+        }
+      ],
+      "notes": [],
+      "source_file": "1 SW generic Flies 2026.pdf",
+      "page": 6,
+      "image": "images/uc-wiggle-tail.jpg",
+      "thumb": "images/uc-wiggle-tail-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 1254,
+        "height": 1254,
+        "source_width": 1254,
+        "source_height": 1254,
+        "highlight_clip_pct": 0.0,
+        "chosen_from": "extract"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "half-candy",
+      "category": "SW generic Flies",
+      "category_id": "sw-generic",
+      "item_type": "fly",
+      "name": "Half CANDY",
+      "colors": [
+        "all white",
+        "MACKEREL",
+        "olive / white",
+        "Tan / white",
+        "Pink / white",
+        "Mullet",
+        "Fl. Yellow / White",
+        "Chartreuse / white",
+        "Black"
+      ],
+      "sizes": [
+        {
+          "hook": "# 04 / 02",
+          "eur": 10,
+          "usd": 10,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 04 / 02 10 Euros / 10 USD"
+        },
+        {
+          "hook": "# 01",
+          "eur": 12,
+          "usd": 12,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 01      12 Euros / 12 USD"
+        },
+        {
+          "hook": "# 1/0",
+          "eur": 16,
+          "usd": 16,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 1/0     16 Euros / 16 USD"
+        }
+      ],
+      "notes": [],
+      "source_file": "1 SW generic Flies 2026.pdf",
+      "page": 7,
+      "image": "images/half-candy.jpg",
+      "thumb": "images/half-candy-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 864,
+        "height": 864,
+        "source_width": 864,
+        "source_height": 864,
+        "highlight_clip_pct": 0.07,
+        "chosen_from": "extract"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "fake-deceiver",
+      "category": "SW generic Flies",
+      "category_id": "sw-generic",
+      "item_type": "fly",
+      "name": "Fake Deceiver",
+      "colors": [
+        "all white",
+        "Eel",
+        "blue Mackerel",
+        "green mackerel",
+        "olive / white",
+        "Tan / white",
+        "Pink / white",
+        "Mullet",
+        "Fl. Yellow / White",
+        "Purple / fucsia / white",
+        "Chartreuse / white",
+        "Black"
+      ],
+      "sizes": [
+        {
+          "hook": "# 02",
+          "eur": 12,
+          "usd": 12,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 02      12 Eur / 12 USD"
+        },
+        {
+          "hook": "# 01",
+          "eur": 15,
+          "usd": 15,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 01      15 Eur / 15 USD"
+        },
+        {
+          "hook": "# 1/0",
+          "eur": 18,
+          "usd": 18,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 1/0     18 Eur / 18 USD"
+        },
+        {
+          "hook": "# 2/0",
+          "eur": 20,
+          "usd": 20,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 2/0     20 Eur / 20 USD"
+        }
+      ],
+      "notes": [],
+      "source_file": "1 SW generic Flies 2026.pdf",
+      "page": 8,
+      "image": "images/fake-deceiver.jpg",
+      "thumb": "images/fake-deceiver-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 1095,
+        "height": 1024,
+        "source_width": 1095,
+        "source_height": 1024,
+        "highlight_clip_pct": 0.0,
+        "chosen_from": "extract"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "fake-deceiver-reverse",
+      "category": "SW generic Flies",
+      "category_id": "sw-generic",
+      "item_type": "fly",
+      "name": "Fake Deceiver Reverse",
+      "colors": [
+        "all white",
+        "Eel",
+        "blue Mackerel",
+        "green mackerel",
+        "olive / white",
+        "Tan / white",
+        "Pink / white",
+        "Mullet",
+        "Fl. Yellow / White",
+        "Purple / fucsia / white",
+        "Chartreuse / white",
+        "Black"
+      ],
+      "sizes": [
+        {
+          "hook": "# 02",
+          "eur": 12,
+          "usd": 12,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 02     12 Euros / 12 USD"
+        },
+        {
+          "hook": "# 01",
+          "eur": 15,
+          "usd": 15,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 01     15 Euros / 15 USD"
+        },
+        {
+          "hook": "# 1/0",
+          "eur": 18,
+          "usd": 18,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 1/0    18 Euros / 18 USD"
+        },
+        {
+          "hook": "# 2/0",
+          "eur": 20,
+          "usd": 20,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 2/0    20 Euros / 20 USD"
+        }
+      ],
+      "notes": [],
+      "source_file": "1 SW generic Flies 2026.pdf",
+      "page": 9,
+      "image": "images/fake-deceiver-reverse.jpg",
+      "thumb": "images/fake-deceiver-reverse-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 1399,
+        "height": 1049,
+        "source_width": 1399,
+        "source_height": 1049,
+        "highlight_clip_pct": 0.0,
+        "chosen_from": "extract"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "flatwing",
+      "category": "SW generic Flies",
+      "category_id": "sw-generic",
+      "item_type": "fly",
+      "name": "Flatwing",
+      "colors": [
+        "all white",
+        "Eel",
+        "blue Mackerel",
+        "green mackerel",
+        "olive / white",
+        "Tan / white",
+        "Pink / white",
+        "Mullet",
+        "Fl. Yellow / White",
+        "Chartreuse / white",
+        "Black"
+      ],
+      "sizes": [
+        {
+          "hook": "# 02",
+          "eur": 10,
+          "usd": 10,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 02    10 Euros / 10 USD"
+        },
+        {
+          "hook": "# 01",
+          "eur": 12,
+          "usd": 12,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 01    12 Euros / 12 USD"
+        },
+        {
+          "hook": "# 1/0",
+          "eur": 14,
+          "usd": 14,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 1/0   14 Euros / 14 USD"
+        }
+      ],
+      "notes": [],
+      "source_file": "1 SW generic Flies 2026.pdf",
+      "page": 10,
+      "image": "images/flatwing.jpg",
+      "thumb": "images/flatwing-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 1283,
+        "height": 963,
+        "source_width": 1283,
+        "source_height": 963,
+        "highlight_clip_pct": 10.68,
+        "chosen_from": "extract"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "bass-slider",
+      "category": "SW generic Flies",
+      "category_id": "sw-generic",
+      "item_type": "fly",
+      "name": "Bass Slider",
+      "colors": [
+        "all White",
+        "Black",
+        "Mullet",
+        "Fl. Yellow / White",
+        "Olive / White",
+        "Chartreuse / White"
+      ],
+      "sizes": [
+        {
+          "hook": "# 02",
+          "eur": 12,
+          "usd": 12,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 02    12 Euros / 12 USD"
+        },
+        {
+          "hook": "# 01",
+          "eur": 14,
+          "usd": 14,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 01    14 Euros / 14 USD"
+        },
+        {
+          "hook": "# 1/0",
+          "eur": 16,
+          "usd": 16,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 1/0   16 Euros / 16 USD"
+        }
+      ],
+      "notes": [],
+      "source_file": "1 SW generic Flies 2026.pdf",
+      "page": 11,
+      "image": "images/bass-slider.jpg",
+      "thumb": "images/bass-slider-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 924,
+        "height": 693,
+        "source_width": 924,
+        "source_height": 693,
+        "highlight_clip_pct": 0.0,
+        "chosen_from": "extract"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "half-and-half",
+      "category": "SW generic Flies",
+      "category_id": "sw-generic",
+      "item_type": "fly",
+      "name": "Half & Half",
+      "colors": [
+        "All Black",
+        "All White",
+        "Tan / White",
+        "Chartreuse / White",
+        "Fl. Yellow / White",
+        "Olive / White",
+        "Mackerel",
+        "Mullet",
+        "Black / Purple",
+        "EEl"
+      ],
+      "sizes": [
+        {
+          "hook": "# 02",
+          "eur": 12,
+          "usd": 12,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 02    12 Euros / 12 USD"
+        },
+        {
+          "hook": "# 01",
+          "eur": 12,
+          "usd": 12,
+          "same_as_previous": true,
+          "note": "Price taken from ditto mark; amounts copied from the previous size row, not independently printed.",
+          "printed": "# 01             ‘’"
+        },
+        {
+          "hook": "# 1/0",
+          "eur": 14,
+          "usd": 14,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 1/0   14 Euros / 14 USD"
+        },
+        {
+          "hook": "# 2/0",
+          "eur": 18,
+          "usd": 18,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 2/0   18 Euros / 18 USD"
+        },
+        {
+          "hook": "# 4/0",
+          "eur": 20,
+          "usd": 20,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 4/0   20 Euros / 20 USD"
+        }
+      ],
+      "notes": [],
+      "source_file": "2 SW generic Flies 2026.pdf",
+      "page": 3,
+      "image": "images/half-and-half.jpg",
+      "thumb": "images/half-and-half-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 1389,
+        "height": 1043,
+        "source_width": 1389,
+        "source_height": 1043,
+        "highlight_clip_pct": 0.0,
+        "chosen_from": "extract"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "b-n-o-clouser-minnow",
+      "category": "SW generic Flies",
+      "category_id": "sw-generic",
+      "item_type": "fly",
+      "name": "B.N.O. Clouser Minnow",
+      "colors": [
+        "All Black",
+        "All White",
+        "Tan / White",
+        "Pink / White",
+        "Chartreuse / White",
+        "Fl. Yellow / White",
+        "Olive / White"
+      ],
+      "sizes": [
+        {
+          "hook": "# 04",
+          "eur": 10,
+          "usd": 10,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 04    10 Euros / 10 USD"
+        },
+        {
+          "hook": "# 02",
+          "eur": 12,
+          "usd": 12,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 02    12 Euros / 12 USD"
+        },
+        {
+          "hook": "# 01",
+          "eur": 14,
+          "usd": 14,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 01    14 Euros / 14 USD"
+        }
+      ],
+      "notes": [],
+      "source_file": "2 SW generic Flies 2026.pdf",
+      "page": 4,
+      "image": "images/b-n-o-clouser-minnow.jpg",
+      "thumb": "images/b-n-o-clouser-minnow-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 932,
+        "height": 699,
+        "source_width": 932,
+        "source_height": 699,
+        "highlight_clip_pct": 0.54,
+        "chosen_from": "extract"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "jiggy",
+      "category": "SW generic Flies",
+      "category_id": "sw-generic",
+      "item_type": "fly",
+      "name": "Jiggy",
+      "colors": [
+        "All Black",
+        "All White",
+        "Tan / White",
+        "Chartreuse / White",
+        "Fl. Yellow / White",
+        "Olive / White"
+      ],
+      "sizes": [
+        {
+          "hook": "# 02",
+          "eur": 10,
+          "usd": 10,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 02    10 Euros / 10 USD"
+        },
+        {
+          "hook": "# 01",
+          "eur": 10,
+          "usd": 10,
+          "same_as_previous": true,
+          "note": "Price taken from ditto mark; amounts copied from the previous size row, not independently printed.",
+          "printed": "# 01             ‘’"
+        },
+        {
+          "hook": "# 1/0",
+          "eur": 12,
+          "usd": 12,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 1/0   12 Euros / 12 USD"
+        }
+      ],
+      "notes": [],
+      "source_file": "2 SW generic Flies 2026.pdf",
+      "page": 5,
+      "image": "images/jiggy.jpg",
+      "thumb": "images/jiggy-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 1197,
+        "height": 899,
+        "source_width": 1197,
+        "source_height": 899,
+        "highlight_clip_pct": 0.01,
+        "chosen_from": "extract"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "bone-deceiver",
+      "category": "SW generic Flies",
+      "category_id": "sw-generic",
+      "item_type": "fly",
+      "name": "Bone Deceiver",
+      "colors": [
+        "Tan / Pink",
+        "Tan"
+      ],
+      "sizes": [
+        {
+          "hook": "# 02",
+          "eur": 12,
+          "usd": 12,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 02     12 Euros / 12 USD"
+        },
+        {
+          "hook": "# 01",
+          "eur": 14,
+          "usd": 14,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 01     14 Euros / 14 USD"
+        },
+        {
+          "hook": "# 1/0",
+          "eur": 16,
+          "usd": 16,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 1/0    16 Euros / 16 USD"
+        },
+        {
+          "hook": "# 2/0",
+          "eur": 18,
+          "usd": 18,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 2/0    18 Euros / 18 USD"
+        },
+        {
+          "hook": "# 4/0",
+          "eur": 20,
+          "usd": 20,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 4/0    20 Euros / 20 USD"
+        }
+      ],
+      "notes": [],
+      "source_file": "2 SW generic Flies 2026.pdf",
+      "page": 6,
+      "image": "images/bone-deceiver.jpg",
+      "thumb": "images/bone-deceiver-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 945,
+        "height": 709,
+        "source_width": 945,
+        "source_height": 709,
+        "highlight_clip_pct": 0.05,
+        "chosen_from": "extract"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "poly-minnow",
+      "category": "SW generic Flies",
+      "category_id": "sw-generic",
+      "item_type": "fly",
+      "name": "Poly Minnow",
+      "colors": [
+        "Tan / White",
+        "All White",
+        "All Black",
+        "Black / Purple",
+        "Red / White",
+        "Chartreuse / White",
+        "Fl. Yellow / White",
+        "Olive / White",
+        "Sardine",
+        "Mullet",
+        "Hot Yellow"
+      ],
+      "sizes": [
+        {
+          "hook": "# 02",
+          "eur": 12,
+          "usd": 12,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 02    12 Euros / 12 USD"
+        },
+        {
+          "hook": "# 01",
+          "eur": 14,
+          "usd": 14,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 01    14 Euros / 14 USD"
+        },
+        {
+          "hook": "# 1/0",
+          "eur": 16,
+          "usd": 16,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 1/0   16 Euros / 16 USD"
+        },
+        {
+          "hook": "# 2/0",
+          "eur": 18,
+          "usd": 18,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 2/0   18 Euros / 18 USD"
+        },
+        {
+          "hook": "# 4/0",
+          "eur": 20,
+          "usd": 20,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 4/0   20 Euros / 20 Usd"
+        }
+      ],
+      "notes": [],
+      "source_file": "2 SW generic Flies 2026.pdf",
+      "page": 7,
+      "image": "images/poly-minnow.jpg",
+      "thumb": "images/poly-minnow-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 1192,
+        "height": 895,
+        "source_width": 1192,
+        "source_height": 895,
+        "highlight_clip_pct": 0.01,
+        "chosen_from": "extract"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "h-poly-minnow",
+      "category": "SW generic Flies",
+      "category_id": "sw-generic",
+      "item_type": "fly",
+      "name": "H-Poly Minnow",
+      "colors": [
+        "Tan",
+        "All White",
+        "All Black",
+        "Black / Purple",
+        "Red / White",
+        "Chartreuse / White",
+        "Fl. Yellow / White",
+        "Olive / White",
+        "Sardine",
+        "Mullet",
+        "Hot Yellow"
+      ],
+      "sizes": [
+        {
+          "hook": "# 06",
+          "eur": 8,
+          "usd": 8,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 06    08 Euros / 08 USD"
+        },
+        {
+          "hook": "# 04",
+          "eur": 10,
+          "usd": 10,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 04    10 Euros / 10 USD"
+        },
+        {
+          "hook": "# 02",
+          "eur": 12,
+          "usd": 12,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 02    12 Euros / 12 USD"
+        },
+        {
+          "hook": "# 01",
+          "eur": 14,
+          "usd": 14,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 01    14 Euros / 14 USD"
+        }
+      ],
+      "notes": [],
+      "source_file": "2 SW generic Flies 2026.pdf",
+      "page": 8,
+      "image": "images/h-poly-minnow.jpg",
+      "thumb": "images/h-poly-minnow-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 938,
+        "height": 623,
+        "source_width": 938,
+        "source_height": 623,
+        "highlight_clip_pct": 0.0,
+        "chosen_from": "extract"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "wave-tail-minnow",
+      "category": "SW generic Flies",
+      "category_id": "sw-generic",
+      "item_type": "fly",
+      "name": "Wave Tail Minnow",
+      "colors": [
+        "ALL White",
+        "ALL BLACK",
+        "Tan / White",
+        "Olive / White",
+        "Sardine",
+        "Chartreuse / White",
+        "Fl. Yellow / White"
+      ],
+      "sizes": [
+        {
+          "hook": "# 08",
+          "eur": 8,
+          "usd": 8,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 08    08 Euros / 08 USD"
+        },
+        {
+          "hook": "# 06",
+          "eur": 8,
+          "usd": 8,
+          "same_as_previous": true,
+          "note": "Price taken from ditto mark; amounts copied from the previous size row, not independently printed.",
+          "printed": "# 06             ‘’"
+        },
+        {
+          "hook": "# 04",
+          "eur": 10,
+          "usd": 10,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 04    10 Euros / 10 USD"
+        },
+        {
+          "hook": "# 02",
+          "eur": 12,
+          "usd": 12,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 02    12 Euros / 12 USD"
+        },
+        {
+          "hook": "# 01",
+          "eur": 14,
+          "usd": 14,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 01    14 Euros / 14 USD"
+        },
+        {
+          "hook": "# 1/0",
+          "eur": 16,
+          "usd": 16,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 1/0   16 Euros / 16 USD"
+        },
+        {
+          "hook": "# 2/0",
+          "eur": 18,
+          "usd": 18,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 2/0   18 Euros / 18 USD"
+        },
+        {
+          "hook": "# 4/0",
+          "eur": 20,
+          "usd": 20,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 4/0   20 Euros / 20 USD"
+        }
+      ],
+      "notes": [],
+      "source_file": "2 SW generic Flies 2026.pdf",
+      "page": 9,
+      "image": "images/wave-tail-minnow.jpg",
+      "thumb": "images/wave-tail-minnow-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 1170,
+        "height": 877,
+        "source_width": 1170,
+        "source_height": 877,
+        "highlight_clip_pct": 0.17,
+        "chosen_from": "extract"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "poly-gurgler-minnow",
+      "category": "SW generic Flies",
+      "category_id": "sw-generic",
+      "item_type": "fly",
+      "name": "Poly Gurgler Minnow",
+      "colors": [
+        "All Black",
+        "Mullet",
+        "All White",
+        "Tan / White",
+        "Pink / White",
+        "Chartreuse / White",
+        "FL. Yellow / White"
+      ],
+      "sizes": [
+        {
+          "hook": "# 02",
+          "eur": 12,
+          "usd": 12,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 02      12 Euros / 12 USD"
+        },
+        {
+          "hook": "# 01",
+          "eur": 14,
+          "usd": 14,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 01      14 Euros / 14 USD"
+        },
+        {
+          "hook": "Jack # 2/0",
+          "eur": 18,
+          "usd": 18,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "Jack # 2/0   18 Euros / 18 USD"
+        },
+        {
+          "hook": "Jack # 4/0",
+          "eur": 20,
+          "usd": 20,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "Jack # 4/0   20 Euros / 20 USD"
+        },
+        {
+          "hook": "GT # 6/0",
+          "eur": 25,
+          "usd": 25,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "GT # 6/0    25 Euros / 25 USD"
+        }
+      ],
+      "notes": [],
+      "source_file": "2 SW generic Flies 2026.pdf",
+      "page": 10,
+      "image": "images/poly-gurgler-minnow.jpg",
+      "thumb": "images/poly-gurgler-minnow-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 1266,
+        "height": 949,
+        "source_width": 1266,
+        "source_height": 949,
+        "highlight_clip_pct": 0.02,
+        "chosen_from": "extract"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "uc-popp",
+      "category": "SW generic Flies",
+      "category_id": "sw-generic",
+      "item_type": "fly",
+      "name": "UC Popp",
+      "colors": [
+        "Solid Black",
+        "All White",
+        "Tan / White",
+        "Olive / White",
+        "Red / White",
+        "Fl. Yellow / White",
+        "Chartreuse / White",
+        "Sardine",
+        "Mullet"
+      ],
+      "sizes": [
+        {
+          "hook": "# 02",
+          "eur": 12,
+          "usd": 12,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 02       12 Euros / 12 USD"
+        },
+        {
+          "hook": "# 01",
+          "eur": 14,
+          "usd": 14,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 01       14 Euros / 14 USD"
+        },
+        {
+          "hook": "# 1/0",
+          "eur": 16,
+          "usd": 16,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 1/0      16 Euros / 16 USD"
+        },
+        {
+          "hook": "GT # 6/0",
+          "eur": 25,
+          "usd": 25,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "GT # 6/0   25 Euros / 25 USD"
+        }
+      ],
+      "notes": [],
+      "source_file": "2 SW generic Flies 2026.pdf",
+      "page": 11,
+      "image": "images/uc-popp.jpg",
+      "thumb": "images/uc-popp-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "weak-overexposed",
+      "photo": {
+        "width": 1000,
+        "height": 751,
+        "source_width": 1000,
+        "source_height": 751,
+        "highlight_clip_pct": 79.48,
+        "chosen_from": "extract"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "flexo-crab-and-half-crab",
+      "category": "SW Flats Flies",
+      "category_id": "sw-flats",
+      "item_type": "fly",
+      "name": "Flexo Crab & Half Crab",
+      "colors": [
+        "All Black",
+        "All White",
+        "Tan",
+        "Red",
+        "Chartreuse",
+        "Blue",
+        "Black",
+        "Orange"
+      ],
+      "sizes": [
+        {
+          "hook": "# 08",
+          "eur": 8,
+          "usd": 8,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 08    08 Euros / 08 USD"
+        },
+        {
+          "hook": "# 06",
+          "eur": 8,
+          "usd": 8,
+          "same_as_previous": true,
+          "note": "Price taken from ditto mark; amounts copied from the previous size row, not independently printed.",
+          "printed": "# 06             ‘’"
+        },
+        {
+          "hook": "# 04",
+          "eur": 8,
+          "usd": 8,
+          "same_as_previous": true,
+          "note": "Price taken from ditto mark; amounts copied from the previous size row, not independently printed.",
+          "printed": "# 04             ‘’"
+        },
+        {
+          "hook": "# 02",
+          "eur": 8,
+          "usd": 8,
+          "same_as_previous": true,
+          "note": "Price taken from ditto mark; amounts copied from the previous size row, not independently printed.",
+          "printed": "# 02             ‘’"
+        }
+      ],
+      "notes": [],
+      "source_file": "3 SW Flats Flies 2026.pdf",
+      "page": 3,
+      "image": "images/flexo-crab-and-half-crab.jpg",
+      "thumb": "images/flexo-crab-and-half-crab-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 910,
+        "height": 683,
+        "source_width": 910,
+        "source_height": 683,
+        "highlight_clip_pct": 1.96,
+        "chosen_from": "extract"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "merkin-crab",
+      "category": "SW Flats Flies",
+      "category_id": "sw-flats",
+      "item_type": "fly",
+      "name": "Merkin Crab",
+      "colors": [
+        "All Black",
+        "All White",
+        "Tan",
+        "Olive"
+      ],
+      "sizes": [
+        {
+          "hook": "# 04",
+          "eur": 10,
+          "usd": 10,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 04    10 Euros / 10 USD"
+        },
+        {
+          "hook": "# 02",
+          "eur": 10,
+          "usd": 10,
+          "same_as_previous": true,
+          "note": "Price taken from ditto mark; amounts copied from the previous size row, not independently printed.",
+          "printed": "# 02             ‘’"
+        }
+      ],
+      "notes": [],
+      "source_file": "3 SW Flats Flies 2026.pdf",
+      "page": 4,
+      "image": "images/merkin-crab.jpg",
+      "thumb": "images/merkin-crab-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "weak-low-res",
+      "photo": {
+        "width": 468,
+        "height": 465,
+        "source_width": 468,
+        "source_height": 465,
+        "highlight_clip_pct": 0.1,
+        "chosen_from": "extract"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "poly-crab",
+      "category": "SW Flats Flies",
+      "category_id": "sw-flats",
+      "item_type": "fly",
+      "name": "Poly Crab",
+      "colors": [
+        "All Black",
+        "All White",
+        "Tan",
+        "Tan / Orange",
+        "Orange"
+      ],
+      "sizes": [
+        {
+          "hook": "# 04",
+          "eur": 10,
+          "usd": 10,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 04    10 Euros / 10 USD"
+        },
+        {
+          "hook": "# 02",
+          "eur": 10,
+          "usd": 10,
+          "same_as_previous": true,
+          "note": "Price taken from ditto mark; amounts copied from the previous size row, not independently printed.",
+          "printed": "# 02             ‘’"
+        }
+      ],
+      "notes": [],
+      "source_file": "3 SW Flats Flies 2026.pdf",
+      "page": 5,
+      "image": "images/poly-crab.jpg",
+      "thumb": "images/poly-crab-thumb.jpg",
+      "photo_source": "page-render",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 643,
+        "height": 479,
+        "source_width": 643,
+        "source_height": 479,
+        "highlight_clip_pct": 0.01,
+        "chosen_from": "page-render"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "rag-head-strong-arm-crab",
+      "category": "SW Flats Flies",
+      "category_id": "sw-flats",
+      "item_type": "fly",
+      "name": "Rag-Head Strong Arm Crab",
+      "colors": [
+        "Black",
+        "White",
+        "Tan"
+      ],
+      "sizes": [
+        {
+          "hook": "# 04",
+          "eur": 8,
+          "usd": 8,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 04    08 Euros / 08 USD"
+        },
+        {
+          "hook": "# 02",
+          "eur": 8,
+          "usd": 8,
+          "same_as_previous": true,
+          "note": "Price taken from ditto mark; amounts copied from the previous size row, not independently printed.",
+          "printed": "# 02             ‘’"
+        }
+      ],
+      "notes": [],
+      "source_file": "3 SW Flats Flies 2026.pdf",
+      "page": 6,
+      "image": "images/rag-head-strong-arm-crab.jpg",
+      "thumb": "images/rag-head-strong-arm-crab-thumb.jpg",
+      "photo_source": "page-render",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 585,
+        "height": 612,
+        "source_width": 585,
+        "source_height": 612,
+        "highlight_clip_pct": 0.01,
+        "chosen_from": "page-render"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "bonefish-bitter",
+      "category": "SW Flats Flies",
+      "category_id": "sw-flats",
+      "item_type": "fly",
+      "name": "Bonefish Bitter",
+      "colors": [
+        "All Black",
+        "All White",
+        "Tan",
+        "Olive",
+        "Yellow",
+        "Red"
+      ],
+      "sizes": [
+        {
+          "hook": "# 06",
+          "eur": 8,
+          "usd": 8,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 06    08 Euros / 08 USD"
+        },
+        {
+          "hook": "# 08",
+          "eur": 8,
+          "usd": 8,
+          "same_as_previous": true,
+          "note": "Price taken from ditto mark; amounts copied from the previous size row, not independently printed.",
+          "printed": "# 08             ‘’"
+        }
+      ],
+      "notes": [],
+      "source_file": "3 SW Flats Flies 2026.pdf",
+      "page": 7,
+      "image": "images/bonefish-bitter.jpg",
+      "thumb": "images/bonefish-bitter-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 879,
+        "height": 879,
+        "source_width": 879,
+        "source_height": 879,
+        "highlight_clip_pct": 0.02,
+        "chosen_from": "extract"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "avalon",
+      "category": "SW Flats Flies",
+      "category_id": "sw-flats",
+      "item_type": "fly",
+      "name": "Avalon",
+      "colors": [
+        "Tan",
+        "White"
+      ],
+      "sizes": [
+        {
+          "hook": "# 04",
+          "eur": 7,
+          "usd": 7,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 04    07 Euros / 07 USD"
+        },
+        {
+          "hook": "# 02",
+          "eur": 7,
+          "usd": 7,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 02    07 Euros / 07 USD"
+        }
+      ],
+      "notes": [],
+      "source_file": "3 SW Flats Flies 2026.pdf",
+      "page": 8,
+      "image": "images/avalon.jpg",
+      "thumb": "images/avalon-thumb.jpg",
+      "photo_source": "page-render",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 641,
+        "height": 478,
+        "source_width": 641,
+        "source_height": 478,
+        "highlight_clip_pct": 4.69,
+        "chosen_from": "page-render"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "uc-crab-floating-or-slow-sinking",
+      "category": "SW Flats Flies",
+      "category_id": "sw-flats",
+      "item_type": "fly",
+      "name": "UC Crab ( floating or Slow Sinking )",
+      "colors": [
+        "Tan / Pearl Belly",
+        "White / Pearl Belly",
+        "Orange / Pearl belly",
+        "Yellow / Pearl belly",
+        "Olive / Pearl Belly",
+        "Black"
+      ],
+      "sizes": [
+        {
+          "hook": "# 06",
+          "eur": 11,
+          "usd": 11,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 06     11 Euros / 11 USD"
+        },
+        {
+          "hook": "# 04",
+          "eur": 11,
+          "usd": 11,
+          "same_as_previous": true,
+          "note": "Price taken from ditto mark; amounts copied from the previous size row, not independently printed.",
+          "printed": "# 04              “"
+        },
+        {
+          "hook": "# 02",
+          "eur": 11,
+          "usd": 11,
+          "same_as_previous": true,
+          "note": "Price taken from ditto mark; amounts copied from the previous size row, not independently printed.",
+          "printed": "# 02              “"
+        }
+      ],
+      "notes": [
+        "When ordering, choose the",
+        "floating or slightly sinking",
+        "version"
+      ],
+      "source_file": "3 SW Flats Flies 2026.pdf",
+      "page": 9,
+      "image": "images/uc-crab-floating-or-slow-sinking.jpg",
+      "thumb": "images/uc-crab-floating-or-slow-sinking-thumb.jpg",
+      "photo_source": "page-render",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 638,
+        "height": 534,
+        "source_width": 638,
+        "source_height": 534,
+        "highlight_clip_pct": 0.0,
+        "chosen_from": "page-render"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "mantis-shrimp",
+      "category": "SW Flats Flies",
+      "category_id": "sw-flats",
+      "item_type": "fly",
+      "name": "Mantis Shrimp",
+      "colors": [
+        "All Black",
+        "All White",
+        "Tan",
+        "Tan / Orange",
+        "Orange",
+        "Olive"
+      ],
+      "sizes": [
+        {
+          "hook": "# 06",
+          "eur": 8,
+          "usd": 8,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 06    08 Euros / 08 USD"
+        },
+        {
+          "hook": "# 04",
+          "eur": 8,
+          "usd": 8,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 04    08 Euros / 08 USD"
+        },
+        {
+          "hook": "# 02",
+          "eur": 8,
+          "usd": 8,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 02    08 Euros / 08 USD"
+        }
+      ],
+      "notes": [],
+      "source_file": "4 SW Flats Flies 2026.pdf",
+      "page": 3,
+      "image": "images/mantis-shrimp.jpg",
+      "thumb": "images/mantis-shrimp-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 918,
+        "height": 688,
+        "source_width": 918,
+        "source_height": 688,
+        "highlight_clip_pct": 0.11,
+        "chosen_from": "extract"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "g-mantis-shrimp",
+      "category": "SW Flats Flies",
+      "category_id": "sw-flats",
+      "item_type": "fly",
+      "name": "G-Mantis Shrimp",
+      "colors": [
+        "All Black",
+        "All White",
+        "Tan",
+        "Tan / Orange",
+        "Orange",
+        "Olive"
+      ],
+      "sizes": [
+        {
+          "hook": "# 06",
+          "eur": 10,
+          "usd": 10,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 06    10 Euros / 10 USD"
+        },
+        {
+          "hook": "# 04",
+          "eur": 10,
+          "usd": 10,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 04    10 Euros / 10 USD"
+        },
+        {
+          "hook": "# 02",
+          "eur": 10,
+          "usd": 10,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 02    10 Euros / 10 USD"
+        }
+      ],
+      "notes": [],
+      "source_file": "4 SW Flats Flies 2026.pdf",
+      "page": 4,
+      "image": "images/g-mantis-shrimp.jpg",
+      "thumb": "images/g-mantis-shrimp-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 917,
+        "height": 688,
+        "source_width": 917,
+        "source_height": 688,
+        "highlight_clip_pct": 56.19,
+        "chosen_from": "extract"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "bonefish-scampi",
+      "category": "SW Flats Flies",
+      "category_id": "sw-flats",
+      "item_type": "fly",
+      "name": "Bonefish Scampi",
+      "colors": [
+        "Tan / Pink",
+        "Tan"
+      ],
+      "sizes": [
+        {
+          "hook": "# 08",
+          "eur": 6,
+          "usd": 6,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 08     06 Euros / 06 USD"
+        },
+        {
+          "hook": "# 06",
+          "eur": 6,
+          "usd": 6,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 06     06 Euros / 06 USD"
+        }
+      ],
+      "notes": [],
+      "source_file": "4 SW Flats Flies 2026.pdf",
+      "page": 5,
+      "image": "images/bonefish-scampi.jpg",
+      "thumb": "images/bonefish-scampi-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 923,
+        "height": 693,
+        "source_width": 923,
+        "source_height": 693,
+        "highlight_clip_pct": 32.01,
+        "chosen_from": "extract"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "gotcha-sili-legs",
+      "category": "SW Flats Flies",
+      "category_id": "sw-flats",
+      "item_type": "fly",
+      "name": "Gotcha sili legs",
+      "colors": [
+        "Tan",
+        "White",
+        "Hot Yellow"
+      ],
+      "sizes": [
+        {
+          "hook": "# 06",
+          "eur": 6,
+          "usd": 6,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 06   06 Euros / 06 USD"
+        },
+        {
+          "hook": "# 08",
+          "eur": 6,
+          "usd": 6,
+          "same_as_previous": true,
+          "note": "Price taken from ditto mark; amounts copied from the previous size row, not independently printed.",
+          "printed": "# 08            ‘’"
+        }
+      ],
+      "notes": [],
+      "source_file": "4 SW Flats Flies 2026.pdf",
+      "page": 6,
+      "image": "images/gotcha-sili-legs.jpg",
+      "thumb": "images/gotcha-sili-legs-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 991,
+        "height": 1322,
+        "source_width": 991,
+        "source_height": 1322,
+        "highlight_clip_pct": 0.0,
+        "chosen_from": "extract"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "squimp",
+      "category": "SW Flats Flies",
+      "category_id": "sw-flats",
+      "item_type": "fly",
+      "name": "Squimp",
+      "colors": [
+        "Tan",
+        "Pink",
+        "White"
+      ],
+      "sizes": [
+        {
+          "hook": "# 06",
+          "eur": 7,
+          "usd": 7,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 06    07 Euros / 07 USD"
+        },
+        {
+          "hook": "# 04",
+          "eur": 7,
+          "usd": 7,
+          "same_as_previous": true,
+          "note": "Price taken from ditto mark; amounts copied from the previous size row, not independently printed.",
+          "printed": "# 04             ‘’"
+        },
+        {
+          "hook": "# 02",
+          "eur": 7,
+          "usd": 7,
+          "same_as_previous": true,
+          "note": "Price taken from ditto mark; amounts copied from the previous size row, not independently printed.",
+          "printed": "# 02             ‘’"
+        }
+      ],
+      "notes": [],
+      "source_file": "4 SW Flats Flies 2026.pdf",
+      "page": 7,
+      "image": "images/squimp.jpg",
+      "thumb": "images/squimp-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 1200,
+        "height": 1600,
+        "source_width": 1800,
+        "source_height": 2400,
+        "highlight_clip_pct": 0.0,
+        "chosen_from": "extract"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "veverka-mantis",
+      "category": "SW Flats Flies",
+      "category_id": "sw-flats",
+      "item_type": "fly",
+      "name": "Veverka Mantis",
+      "colors": [
+        "Tan"
+      ],
+      "sizes": [
+        {
+          "hook": "# 04",
+          "eur": 8,
+          "usd": 8,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 04    08 Euros / 08 USD"
+        },
+        {
+          "hook": "# 02",
+          "eur": 8,
+          "usd": 8,
+          "same_as_previous": true,
+          "note": "Price taken from ditto mark; amounts copied from the previous size row, not independently printed.",
+          "printed": "# 02             ‘’"
+        }
+      ],
+      "notes": [],
+      "source_file": "4 SW Flats Flies 2026.pdf",
+      "page": 8,
+      "image": "images/veverka-mantis.jpg",
+      "thumb": "images/veverka-mantis-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 1022,
+        "height": 691,
+        "source_width": 1022,
+        "source_height": 691,
+        "highlight_clip_pct": 76.0,
+        "chosen_from": "extract"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "bongo-fly",
+      "category": "SW Flats Flies",
+      "category_id": "sw-flats",
+      "item_type": "fly",
+      "name": "Bongo Fly",
+      "colors": [
+        "Black",
+        "White",
+        "Tan",
+        "Orange",
+        "Tan / Orange",
+        "Pink"
+      ],
+      "sizes": [
+        {
+          "hook": "# 08",
+          "eur": 7,
+          "usd": 7,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 08    07 Euros / 07 USD"
+        },
+        {
+          "hook": "# 06",
+          "eur": 7,
+          "usd": 7,
+          "same_as_previous": true,
+          "note": "Price taken from ditto mark; amounts copied from the previous size row, not independently printed.",
+          "printed": "# 06             ‘’"
+        }
+      ],
+      "notes": [],
+      "source_file": "4 SW Flats Flies 2026.pdf",
+      "page": 9,
+      "image": "images/bongo-fly.jpg",
+      "thumb": "images/bongo-fly-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 931,
+        "height": 699,
+        "source_width": 931,
+        "source_height": 699,
+        "highlight_clip_pct": 0.1,
+        "chosen_from": "extract"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "g-mussel",
+      "category": "SW Flies",
+      "category_id": "sw-flies",
+      "item_type": "fly",
+      "name": "G - Mussel",
+      "colors": [
+        "Black",
+        "Tan",
+        "White"
+      ],
+      "sizes": [
+        {
+          "hook": "# 06",
+          "eur": 8,
+          "usd": 8,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 06     08 Euros / 08 USD"
+        },
+        {
+          "hook": "# 08",
+          "eur": 8,
+          "usd": 8,
+          "same_as_previous": true,
+          "note": "Price taken from ditto mark; amounts copied from the previous size row, not independently printed.",
+          "printed": "# 08             ‘’"
+        },
+        {
+          "hook": "# 04",
+          "eur": 10,
+          "usd": 10,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 04     10 Euros / 10 USD"
+        },
+        {
+          "hook": "# 02",
+          "eur": 10,
+          "usd": 10,
+          "same_as_previous": true,
+          "note": "Price taken from ditto mark; amounts copied from the previous size row, not independently printed.",
+          "printed": "# 02             ‘’"
+        }
+      ],
+      "notes": [
+        "Available Hooks",
+        "Owner 5306 ( FlyLiner )",
+        "Ahrex Sa 220"
+      ],
+      "source_file": "5 SW Flies 2026.pdf",
+      "page": 3,
+      "image": "images/g-mussel.jpg",
+      "thumb": "images/g-mussel-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 1600,
+        "height": 1201,
+        "source_width": 1811,
+        "source_height": 1359,
+        "highlight_clip_pct": 0.02,
+        "chosen_from": "extract"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "g-clam",
+      "category": "SW Flies",
+      "category_id": "sw-flies",
+      "item_type": "fly",
+      "name": "G - Clam",
+      "colors": [
+        "Black / Purple",
+        "Tan / White",
+        "All White"
+      ],
+      "sizes": [
+        {
+          "hook": "#06",
+          "eur": 10,
+          "usd": 10,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "#06    10 Euros / 10 USD"
+        }
+      ],
+      "notes": [],
+      "source_file": "5 SW Flies 2026.pdf",
+      "page": 4,
+      "image": "images/g-clam.jpg",
+      "thumb": "images/g-clam-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 1402,
+        "height": 1052,
+        "source_width": 1402,
+        "source_height": 1052,
+        "highlight_clip_pct": 90.42,
+        "chosen_from": "extract"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "sea-urchin",
+      "category": "SW Flies",
+      "category_id": "sw-flies",
+      "item_type": "fly",
+      "name": "Sea Urchin",
+      "colors": [
+        "Tan",
+        "Black",
+        "Olive"
+      ],
+      "sizes": [
+        {
+          "hook": "# 06",
+          "eur": 7,
+          "usd": 7,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 06    07 Euros / 07 USD"
+        },
+        {
+          "hook": "# 04",
+          "eur": 7,
+          "usd": 7,
+          "same_as_previous": true,
+          "note": "Price taken from ditto mark; amounts copied from the previous size row, not independently printed.",
+          "printed": "# 04             ‘’"
+        },
+        {
+          "hook": "# 02",
+          "eur": 7,
+          "usd": 7,
+          "same_as_previous": true,
+          "note": "Price taken from ditto mark; amounts copied from the previous size row, not independently printed.",
+          "printed": "# 02             ‘’"
+        }
+      ],
+      "notes": [
+        "Available Hooks",
+        "Owner 5306 ( FlyLiner )"
+      ],
+      "source_file": "5 SW Flies 2026.pdf",
+      "page": 5,
+      "image": "images/sea-urchin.jpg",
+      "thumb": "images/sea-urchin-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 1199,
+        "height": 1600,
+        "source_width": 1799,
+        "source_height": 2400,
+        "highlight_clip_pct": 0.0,
+        "chosen_from": "extract"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "micro-gurgler",
+      "category": "SW Flies",
+      "category_id": "sw-flies",
+      "item_type": "fly",
+      "name": "Micro Gurgler",
+      "colors": [
+        "Tan / White",
+        "Pink / White",
+        "White"
+      ],
+      "sizes": [
+        {
+          "hook": "# 08",
+          "eur": 8,
+          "usd": 8,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 08     08 Euros / 08 USD"
+        },
+        {
+          "hook": "# 06",
+          "eur": 8,
+          "usd": 8,
+          "same_as_previous": true,
+          "note": "Price taken from ditto mark; amounts copied from the previous size row, not independently printed.",
+          "printed": "# 06              ‘’"
+        }
+      ],
+      "notes": [
+        "Available Hooks",
+        "Owner 5306 ( FlyLiner )",
+        "Ahrex SA 220"
+      ],
+      "source_file": "5 SW Flies 2026.pdf",
+      "page": 6,
+      "image": "images/micro-gurgler.jpg",
+      "thumb": "images/micro-gurgler-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 1600,
+        "height": 1201,
+        "source_width": 2051,
+        "source_height": 1539,
+        "highlight_clip_pct": 0.0,
+        "chosen_from": "extract"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "l-r-glass-minnow",
+      "category": "SW Flies",
+      "category_id": "sw-flies",
+      "item_type": "fly",
+      "name": "L.R. Glass Minnow",
+      "colors": [
+        "Clear / Tan",
+        "Clear / Grey",
+        "Clear / White",
+        "Clear / Olive",
+        "Clear / FL. Yellow",
+        "Clear / Chartreuse",
+        "Clear / Pink",
+        "Clear / Light Blue"
+      ],
+      "sizes": [
+        {
+          "hook": "# 08",
+          "eur": 10,
+          "usd": 10,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 08    10 Euros / 10 USD"
+        },
+        {
+          "hook": "# 06",
+          "eur": 10,
+          "usd": 10,
+          "same_as_previous": true,
+          "note": "Price taken from ditto mark; amounts copied from the previous size row, not independently printed.",
+          "printed": "# 06             ‘’"
+        },
+        {
+          "hook": "# 1/0",
+          "eur": 15,
+          "usd": 15,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 1/0   15 Euros / 15 USD"
+        },
+        {
+          "hook": "# 2/0",
+          "eur": 15,
+          "usd": 15,
+          "same_as_previous": true,
+          "note": "Price taken from ditto mark; amounts copied from the previous size row, not independently printed.",
+          "printed": "# 2/0            ‘’"
+        }
+      ],
+      "notes": [
+        "Available Hooks",
+        "Ahrex SA 280",
+        "Owner 5306 ( FlyLiner )"
+      ],
+      "source_file": "5 SW Flies 2026.pdf",
+      "page": 7,
+      "image": "images/l-r-glass-minnow.jpg",
+      "thumb": "images/l-r-glass-minnow-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 850,
+        "height": 830,
+        "source_width": 850,
+        "source_height": 830,
+        "highlight_clip_pct": 0.53,
+        "chosen_from": "extract"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "l-r-minnow",
+      "category": "SW Flies",
+      "category_id": "sw-flies",
+      "item_type": "fly",
+      "name": "L.R. Minnow",
+      "colors": [
+        "Tan / White",
+        "Pink / White",
+        "All White",
+        "Blue / White",
+        "Light Blue / White",
+        "Olive / White",
+        "Grey"
+      ],
+      "sizes": [
+        {
+          "hook": "# 08",
+          "eur": 7,
+          "usd": 7,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 08    07 Euros / 07 USD"
+        },
+        {
+          "hook": "# 06",
+          "eur": 7,
+          "usd": 7,
+          "same_as_previous": true,
+          "note": "Price taken from ditto mark; amounts copied from the previous size row, not independently printed.",
+          "printed": "# 06             ‘’"
+        }
+      ],
+      "notes": [
+        "Available Hooks",
+        "Ahrex SA 220"
+      ],
+      "source_file": "5 SW Flies 2026.pdf",
+      "page": 8,
+      "image": "images/l-r-minnow.jpg",
+      "thumb": "images/l-r-minnow-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 937,
+        "height": 751,
+        "source_width": 937,
+        "source_height": 751,
+        "highlight_clip_pct": 0.5,
+        "chosen_from": "extract"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "tarpon-toad",
+      "category": "SW Specific Flies",
+      "category_id": "sw-specific",
+      "item_type": "fly",
+      "name": "Tarpon Toad",
+      "colors": [
+        "Tan / White",
+        "Black / Purple",
+        "Chartreuse",
+        "Black / Red"
+      ],
+      "sizes": [
+        {
+          "hook": "# 1/0",
+          "eur": 12,
+          "usd": 12,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 1/0   12 Euros / 12 USD"
+        },
+        {
+          "hook": "# 2/0",
+          "eur": 12,
+          "usd": 12,
+          "same_as_previous": true,
+          "note": "Price taken from ditto mark; amounts copied from the previous size row, not independently printed.",
+          "printed": "# 2/0            ‘’"
+        }
+      ],
+      "notes": [],
+      "source_file": "6 SW Specific Flies 2026.pdf",
+      "page": 3,
+      "image": "images/tarpon-toad.jpg",
+      "thumb": "images/tarpon-toad-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 767,
+        "height": 959,
+        "source_width": 767,
+        "source_height": 959,
+        "highlight_clip_pct": 0.0,
+        "chosen_from": "extract"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "tarpon-toad-variant",
+      "category": "SW Specific Flies",
+      "category_id": "sw-specific",
+      "item_type": "fly",
+      "name": "Tarpon Toad Variant",
+      "colors": [
+        "Tan",
+        "Tan / White",
+        "Black",
+        "White",
+        "Black / Purple",
+        "Black / Red",
+        "Fl. Yellow / White",
+        "Chartreuse / White"
+      ],
+      "sizes": [
+        {
+          "hook": "# 01",
+          "eur": 12,
+          "usd": 12,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 01        12 Euros / 12 USD"
+        },
+        {
+          "hook": "# 1/0",
+          "eur": 12,
+          "usd": 12,
+          "same_as_previous": true,
+          "note": "Price taken from ditto mark; amounts copied from the previous size row, not independently printed.",
+          "printed": "# 1/0                ‘’"
+        },
+        {
+          "hook": "# 2/0",
+          "eur": 14,
+          "usd": 14,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 2/0       14 Euros / 14 USD"
+        },
+        {
+          "hook": "# 4/0",
+          "eur": 18,
+          "usd": 18,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 4/0       18 Euros / 18 USD"
+        }
+      ],
+      "notes": [],
+      "source_file": "6 SW Specific Flies 2026.pdf",
+      "page": 4,
+      "image": "images/tarpon-toad-variant.jpg",
+      "thumb": "images/tarpon-toad-variant-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 1044,
+        "height": 783,
+        "source_width": 1044,
+        "source_height": 783,
+        "highlight_clip_pct": 0.06,
+        "chosen_from": "extract"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "poly-minnow-sp",
+      "category": "SW Specific Flies",
+      "category_id": "sw-specific",
+      "item_type": "fly",
+      "name": "Poly Minnow Sp.",
+      "colors": [
+        "All White",
+        "Red / White",
+        "Tan / White",
+        "All Black",
+        "Black / Purple",
+        "Fl. Yellow / White",
+        "Chartreuse / White",
+        "Tan / White"
+      ],
+      "sizes": [
+        {
+          "hook": "# 2/0",
+          "eur": 18,
+          "usd": 18,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 2/0       18 Euros / 18 USD"
+        },
+        {
+          "hook": "# 4/0",
+          "eur": 20,
+          "usd": 20,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 4/0       20 Euros / 20 USD"
+        },
+        {
+          "hook": "# 6/0",
+          "eur": 22,
+          "usd": 22,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 6/0       22 Euros / 22 USD"
+        },
+        {
+          "hook": "# 8/0",
+          "eur": 25,
+          "usd": 25,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 8/0       25 Euros / 25 USD"
+        }
+      ],
+      "notes": [],
+      "source_file": "6 SW Specific Flies 2026.pdf",
+      "page": 5,
+      "image": "images/poly-minnow-sp.jpg",
+      "thumb": "images/poly-minnow-sp-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 1062,
+        "height": 796,
+        "source_width": 1062,
+        "source_height": 796,
+        "highlight_clip_pct": 0.05,
+        "chosen_from": "extract"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "n-and-b-deceiver",
+      "category": "SW Specific Flies",
+      "category_id": "sw-specific",
+      "item_type": "fly",
+      "name": "N & B Deceiver",
+      "colors": [
+        "All White",
+        "Mullet",
+        "Tan / White",
+        "All Black",
+        "Black / Purple",
+        "Chartreuse / White",
+        "FL. Yellow / White",
+        "Sardine",
+        "Olive White"
+      ],
+      "sizes": [
+        {
+          "hook": "# 2/0",
+          "eur": 18,
+          "usd": 18,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 2/0    18 Euros / 18 USD"
+        },
+        {
+          "hook": "# 4/0",
+          "eur": 20,
+          "usd": 20,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 4/0    20 Euros / 20 USD"
+        },
+        {
+          "hook": "# 6/0",
+          "eur": 25,
+          "usd": 25,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 6/0    25 Euros / 25 USD"
+        },
+        {
+          "hook": "# 8/0",
+          "eur": 30,
+          "usd": 30,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 8/0    30 Euros / 30 USD"
+        }
+      ],
+      "notes": [],
+      "source_file": "6 SW Specific Flies 2026.pdf",
+      "page": 6,
+      "image": "images/n-and-b-deceiver.jpg",
+      "thumb": "images/n-and-b-deceiver-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 1213,
+        "height": 910,
+        "source_width": 1213,
+        "source_height": 910,
+        "highlight_clip_pct": 0.01,
+        "chosen_from": "extract"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "gt-and-tarpon-brush-fly",
+      "category": "SW Specific Flies",
+      "category_id": "sw-specific",
+      "item_type": "fly",
+      "name": "GT & Tarpon Brush Fly",
+      "colors": [
+        "White / Tan / Cream",
+        "Black / Purple",
+        "all Black",
+        "Black / Purple",
+        "All White",
+        "Chartreuse / White",
+        "Fl. Yellow / White",
+        "Tan / White"
+      ],
+      "sizes": [
+        {
+          "hook": "# 2/0",
+          "eur": 18,
+          "usd": 18,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 2/0      18 Euros / 18 USD"
+        },
+        {
+          "hook": "# 4/0",
+          "eur": 20,
+          "usd": 20,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 4/0      20 Euros / 20 USD"
+        },
+        {
+          "hook": "# 6/0",
+          "eur": 25,
+          "usd": 25,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 6/0      25 Euros / 25 USD"
+        },
+        {
+          "hook": "# 8/0",
+          "eur": 30,
+          "usd": 30,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 8/0      30 Euros / 30 USD"
+        }
+      ],
+      "notes": [],
+      "source_file": "6 SW Specific Flies 2026.pdf",
+      "page": 7,
+      "image": "images/gt-and-tarpon-brush-fly.jpg",
+      "thumb": "images/gt-and-tarpon-brush-fly-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 1057,
+        "height": 792,
+        "source_width": 1057,
+        "source_height": 792,
+        "highlight_clip_pct": 0.01,
+        "chosen_from": "extract"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "h-deceiver",
+      "category": "SW Specific Flies",
+      "category_id": "sw-specific",
+      "item_type": "fly",
+      "name": "H - Deceiver",
+      "colors": [
+        "All White",
+        "all Black",
+        "Black / Chartreuse",
+        "Black / Purple",
+        "Chartreuse / White",
+        "Fl. Yellow / White",
+        "Red"
+      ],
+      "sizes": [
+        {
+          "hook": "# 4/0",
+          "eur": 20,
+          "usd": 20,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 4/0      20 Euros / 20 USD"
+        },
+        {
+          "hook": "# 6/0",
+          "eur": 25,
+          "usd": 25,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 6/0      25 Euros / 25 USD"
+        },
+        {
+          "hook": "# 8/0",
+          "eur": 30,
+          "usd": 30,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 8/0      30 Euros / 30 USD"
+        }
+      ],
+      "notes": [],
+      "source_file": "6 SW Specific Flies 2026.pdf",
+      "page": 8,
+      "image": "images/h-deceiver.jpg",
+      "thumb": "images/h-deceiver-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 1044,
+        "height": 783,
+        "source_width": 1044,
+        "source_height": 783,
+        "highlight_clip_pct": 0.0,
+        "chosen_from": "extract"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "tuna-u-c",
+      "category": "SW Specific Flies",
+      "category_id": "sw-specific",
+      "item_type": "fly",
+      "name": "Tuna U.C.",
+      "colors": [
+        "UV White",
+        "Pink / White",
+        "Blue / White",
+        "Black",
+        "FL. Yellow / White",
+        "Chartreuse / White",
+        "Anchovy",
+        "Sardine"
+      ],
+      "sizes": [
+        {
+          "hook": "# 1/0",
+          "eur": 20,
+          "usd": 20,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 1/0     20 Euros / 20 USD"
+        },
+        {
+          "hook": "# 2/0",
+          "eur": 20,
+          "usd": 20,
+          "same_as_previous": true,
+          "note": "Price taken from ditto mark; amounts copied from the previous size row, not independently printed.",
+          "printed": "# 2/0              ‘’"
+        },
+        {
+          "hook": "# 3/0",
+          "eur": 20,
+          "usd": 20,
+          "same_as_previous": true,
+          "note": "Price taken from ditto mark; amounts copied from the previous size row, not independently printed.",
+          "printed": "# 3/0              ‘’"
+        }
+      ],
+      "notes": [
+        "Tested on 80 kg. / 176 Lbs Tuna"
+      ],
+      "source_file": "7 SW Specific Flies 2026.pdf",
+      "page": 3,
+      "image": "images/tuna-u-c.jpg",
+      "thumb": "images/tuna-u-c-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 905,
+        "height": 712,
+        "source_width": 905,
+        "source_height": 712,
+        "highlight_clip_pct": 0.04,
+        "chosen_from": "extract"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "shark-fly",
+      "category": "SW Specific Flies",
+      "category_id": "sw-specific",
+      "item_type": "fly",
+      "name": "Shark Fly",
+      "colors": [
+        "Red",
+        "Red / Yellow",
+        "Red / Yellow / Orange"
+      ],
+      "sizes": [
+        {
+          "hook": "# 4/0",
+          "eur": 25,
+          "usd": 25,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 4/0    25 Euros / 25 USD"
+        },
+        {
+          "hook": "# 6/0",
+          "eur": 25,
+          "usd": 25,
+          "same_as_previous": true,
+          "note": "Price taken from ditto mark; amounts copied from the previous size row, not independently printed.",
+          "printed": "# 6/0             ‘’"
+        },
+        {
+          "hook": "# 8/0",
+          "eur": 25,
+          "usd": 25,
+          "same_as_previous": true,
+          "note": "Price taken from ditto mark; amounts copied from the previous size row, not independently printed.",
+          "printed": "# 8/0             ‘’"
+        }
+      ],
+      "notes": [],
+      "source_file": "7 SW Specific Flies 2026.pdf",
+      "page": 4,
+      "image": "images/shark-fly.jpg",
+      "thumb": "images/shark-fly-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 981,
+        "height": 792,
+        "source_width": 981,
+        "source_height": 792,
+        "highlight_clip_pct": 0.0,
+        "chosen_from": "extract"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "lamborghini",
+      "category": "SW Specific Flies",
+      "category_id": "sw-specific",
+      "item_type": "fly",
+      "name": "Lamborghini",
+      "colors": [],
+      "sizes": [
+        {
+          "hook": "# 2/0",
+          "eur": 18,
+          "usd": 18,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 2/0     18 Euros / 18 USD"
+        },
+        {
+          "hook": "# 4/0",
+          "eur": 20,
+          "usd": 20,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 4/0     20 Euros / 20 USD"
+        },
+        {
+          "hook": "# 6/0",
+          "eur": 25,
+          "usd": 25,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 6/0     25 Euros / 25 USD"
+        },
+        {
+          "hook": "# 8/0",
+          "eur": 30,
+          "usd": 30,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 8/0     30 Euros / 30 USD"
+        }
+      ],
+      "notes": [],
+      "source_file": "7 SW Specific Flies 2026.pdf",
+      "page": 5,
+      "image": "images/lamborghini.jpg",
+      "thumb": "images/lamborghini-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 1295,
+        "height": 972,
+        "source_width": 1295,
+        "source_height": 972,
+        "highlight_clip_pct": 1.69,
+        "chosen_from": "extract"
+      },
+      "colors_listed": false
+    },
+    {
+      "id": "ballyhoo",
+      "category": "SW Specific Flies",
+      "category_id": "sw-specific",
+      "item_type": "fly",
+      "name": "Ballyhoo",
+      "colors": [
+        "Ballyhoo Classic",
+        "Mullet",
+        "Pink / White"
+      ],
+      "sizes": [
+        {
+          "hook": "# 1/0",
+          "eur": 25,
+          "usd": 25,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 1/0     25 Euros / 25 USD"
+        },
+        {
+          "hook": "# 6/0",
+          "eur": 30,
+          "usd": 30,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 6/0     30 Euros / 30 USD"
+        },
+        {
+          "hook": "# 8/0",
+          "eur": 35,
+          "usd": 35,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 8/0     35 Euros / 35 USD"
+        }
+      ],
+      "notes": [
+        "# 1/0 Ahrex SA 220",
+        "# 6/0 Gamakatsu SL12S",
+        "# 8/0 Gamakatsu SL12S"
+      ],
+      "source_file": "7 SW Specific Flies 2026.pdf",
+      "page": 6,
+      "image": "images/ballyhoo.jpg",
+      "thumb": "images/ballyhoo-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 1062,
+        "height": 796,
+        "source_width": 1062,
+        "source_height": 796,
+        "highlight_clip_pct": 0.0,
+        "chosen_from": "extract"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "poly-squid",
+      "category": "SW Specific Flies",
+      "category_id": "sw-specific",
+      "item_type": "fly",
+      "name": "Poly Squid",
+      "colors": [
+        "Tan / White",
+        "Pink / White",
+        "All White"
+      ],
+      "sizes": [
+        {
+          "hook": "# 01",
+          "eur": 30,
+          "usd": 30,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 01      30 Euros / 30 USD"
+        },
+        {
+          "hook": "# 1/0",
+          "eur": 30,
+          "usd": 30,
+          "same_as_previous": true,
+          "note": "Price taken from ditto mark; amounts copied from the previous size row, not independently printed.",
+          "printed": "# 1/0              ‘’"
+        },
+        {
+          "hook": "# 2/0",
+          "eur": 30,
+          "usd": 30,
+          "same_as_previous": true,
+          "note": "Price taken from ditto mark; amounts copied from the previous size row, not independently printed.",
+          "printed": "# 2/0              ‘’"
+        }
+      ],
+      "notes": [],
+      "source_file": "7 SW Specific Flies 2026.pdf",
+      "page": 7,
+      "image": "images/poly-squid.jpg",
+      "thumb": "images/poly-squid-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 994,
+        "height": 759,
+        "source_width": 994,
+        "source_height": 759,
+        "highlight_clip_pct": 0.03,
+        "chosen_from": "extract"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "marlin-sp",
+      "category": "SW Specific Flies",
+      "category_id": "sw-specific",
+      "item_type": "fly",
+      "name": "Marlin Sp.",
+      "colors": [
+        "Sardine"
+      ],
+      "sizes": [
+        {
+          "hook": "# 8/0",
+          "eur": 35,
+          "usd": 35,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 8/0 35 Euros / 35 USD"
+        }
+      ],
+      "notes": [],
+      "source_file": "7 SW Specific Flies 2026.pdf",
+      "page": 8,
+      "image": "images/marlin-sp.jpg",
+      "thumb": "images/marlin-sp-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 1128,
+        "height": 846,
+        "source_width": 1128,
+        "source_height": 846,
+        "highlight_clip_pct": 0.06,
+        "chosen_from": "extract"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "big-tarpon-sp",
+      "category": "SW Specific Flies",
+      "category_id": "sw-specific",
+      "item_type": "fly",
+      "name": "BIG Tarpon Sp.",
+      "colors": [
+        "Sardine"
+      ],
+      "sizes": [
+        {
+          "hook": "# 6/0",
+          "eur": 25,
+          "usd": 25,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 6/0 25 Euros / 25 USD"
+        }
+      ],
+      "notes": [],
+      "source_file": "7 SW Specific Flies 2026.pdf",
+      "page": 9,
+      "image": "images/big-tarpon-sp.jpg",
+      "thumb": "images/big-tarpon-sp-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 1128,
+        "height": 846,
+        "source_width": 1128,
+        "source_height": 846,
+        "highlight_clip_pct": 0.02,
+        "chosen_from": "extract"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "gt-and-tarpon-fd",
+      "category": "SW Specific Flies",
+      "category_id": "sw-specific",
+      "item_type": "fly",
+      "name": "GT & Tarpon FD",
+      "colors": [
+        "All White",
+        "Mullet",
+        "Tan / White",
+        "All Black",
+        "Black / Purple",
+        "Chartreuse / White",
+        "FL. Yellow / White",
+        "Sardine"
+      ],
+      "sizes": [
+        {
+          "hook": "# 2/0",
+          "eur": 18,
+          "usd": 18,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 2/0      18 Euros / 18 USD"
+        },
+        {
+          "hook": "# 4/0",
+          "eur": 20,
+          "usd": 20,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 4/0      20 Euros / 20 USD"
+        },
+        {
+          "hook": "# 6/0",
+          "eur": 25,
+          "usd": 25,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 6/0      25 Euros / 25 USD"
+        },
+        {
+          "hook": "# 8/0",
+          "eur": 30,
+          "usd": 30,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 8/0      30 Euros / 30 USD"
+        }
+      ],
+      "notes": [],
+      "source_file": "7 SW Specific Flies 2026.pdf",
+      "page": 10,
+      "image": "images/gt-and-tarpon-fd.jpg",
+      "thumb": "images/gt-and-tarpon-fd-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 1153,
+        "height": 865,
+        "source_width": 1153,
+        "source_height": 865,
+        "highlight_clip_pct": 0.07,
+        "chosen_from": "extract"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "fb",
+      "category": "SW Specific Flies",
+      "category_id": "sw-specific",
+      "item_type": "fly",
+      "name": "FB",
+      "colors": [
+        "All White",
+        "All Black",
+        "Red",
+        "Black / Red",
+        "Black / Purple",
+        "White / Tan",
+        "Sardine",
+        "White / Fluo Yellow",
+        "White / Red"
+      ],
+      "sizes": [
+        {
+          "hook": "#6/0",
+          "eur": 50,
+          "usd": 50,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "#6/0     50 Euros / 50 USD"
+        },
+        {
+          "hook": "#8/0",
+          "eur": 60,
+          "usd": 60,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "#8/0     60 Euros / 60 USD"
+        }
+      ],
+      "notes": [],
+      "source_file": "7 SW Specific Flies 2026.pdf",
+      "page": 11,
+      "image": "images/fb.jpg",
+      "thumb": "images/fb-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 1086,
+        "height": 815,
+        "source_width": 1086,
+        "source_height": 815,
+        "highlight_clip_pct": 0.07,
+        "chosen_from": "extract"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "mahi-mahi",
+      "category": "FRAMES",
+      "category_id": "frames",
+      "item_type": "frame",
+      "name": "Mahi Mahi",
+      "colors": [],
+      "sizes": [
+        {
+          "hook": null,
+          "eur": 120,
+          "usd": 140,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "Mahi Mahi   120 Euros 140 USD"
+        }
+      ],
+      "notes": [],
+      "source_file": "8 FRAMES 2026.pdf",
+      "page": 2,
+      "image": "images/mahi-mahi.jpg",
+      "thumb": "images/mahi-mahi-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 1331,
+        "height": 997,
+        "source_width": 1331,
+        "source_height": 997,
+        "highlight_clip_pct": 0.0,
+        "chosen_from": "extract"
+      },
+      "colors_listed": false
+    },
+    {
+      "id": "wahoo",
+      "category": "FRAMES",
+      "category_id": "frames",
+      "item_type": "frame",
+      "name": "Wahoo",
+      "colors": [],
+      "sizes": [
+        {
+          "hook": null,
+          "eur": 140,
+          "usd": 160,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "Wahoo   140 Euros 160 USD"
+        }
+      ],
+      "notes": [],
+      "source_file": "8 FRAMES 2026.pdf",
+      "page": 3,
+      "image": "images/wahoo.jpg",
+      "thumb": "images/wahoo-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 1270,
+        "height": 952,
+        "source_width": 1270,
+        "source_height": 952,
+        "highlight_clip_pct": 0.0,
+        "chosen_from": "extract"
+      },
+      "colors_listed": false
+    },
+    {
+      "id": "yellowfin-tuna-color-1",
+      "category": "FRAMES",
+      "category_id": "frames",
+      "item_type": "frame",
+      "name": "YellowFin Tuna ( Color 1 )",
+      "colors": [],
+      "sizes": [
+        {
+          "hook": null,
+          "eur": 160,
+          "usd": 180,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "YellowFin Tuna ( Color 1 )   160 Euros 180 USD"
+        }
+      ],
+      "notes": [],
+      "source_file": "8 FRAMES 2026.pdf",
+      "page": 4,
+      "image": "images/yellowfin-tuna-color-1.jpg",
+      "thumb": "images/yellowfin-tuna-color-1-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 1316,
+        "height": 987,
+        "source_width": 1316,
+        "source_height": 987,
+        "highlight_clip_pct": 0.0,
+        "chosen_from": "extract"
+      },
+      "colors_listed": false
+    },
+    {
+      "id": "yellowfin-tuna-color-2",
+      "category": "FRAMES",
+      "category_id": "frames",
+      "item_type": "frame",
+      "name": "YellowFin Tuna ( color 2 )",
+      "colors": [],
+      "sizes": [
+        {
+          "hook": null,
+          "eur": 160,
+          "usd": 180,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "YellowFin Tuna ( color 2 )   160 Euros 180 USD"
+        }
+      ],
+      "notes": [],
+      "source_file": "8 FRAMES 2026.pdf",
+      "page": 5,
+      "image": "images/yellowfin-tuna-color-2.jpg",
+      "thumb": "images/yellowfin-tuna-color-2-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 1315,
+        "height": 987,
+        "source_width": 1315,
+        "source_height": 987,
+        "highlight_clip_pct": 0.0,
+        "chosen_from": "extract"
+      },
+      "colors_listed": false
+    },
+    {
+      "id": "bluefin-tuna",
+      "category": "FRAMES",
+      "category_id": "frames",
+      "item_type": "frame",
+      "name": "BlueFin Tuna",
+      "colors": [],
+      "sizes": [
+        {
+          "hook": null,
+          "eur": 160,
+          "usd": 180,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "BlueFin Tuna   160 Euros 180 USD"
+        }
+      ],
+      "notes": [],
+      "source_file": "8 FRAMES 2026.pdf",
+      "page": 6,
+      "image": "images/bluefin-tuna.jpg",
+      "thumb": "images/bluefin-tuna-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 1270,
+        "height": 1138,
+        "source_width": 1270,
+        "source_height": 1138,
+        "highlight_clip_pct": 0.0,
+        "chosen_from": "extract"
+      },
+      "colors_listed": false
+    },
+    {
+      "id": "sailfish",
+      "category": "FRAMES",
+      "category_id": "frames",
+      "item_type": "frame",
+      "name": "SailFish",
+      "colors": [],
+      "sizes": [
+        {
+          "hook": null,
+          "eur": 160,
+          "usd": 180,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "SailFish   160 Euros 180 USD"
+        }
+      ],
+      "notes": [],
+      "source_file": "8 FRAMES 2026.pdf",
+      "page": 7,
+      "image": "images/sailfish.jpg",
+      "thumb": "images/sailfish-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 1292,
+        "height": 969,
+        "source_width": 1292,
+        "source_height": 969,
+        "highlight_clip_pct": 7.23,
+        "chosen_from": "extract"
+      },
+      "colors_listed": false
+    },
+    {
+      "id": "striped-marlin",
+      "category": "FRAMES",
+      "category_id": "frames",
+      "item_type": "frame",
+      "name": "Striped Marlin",
+      "colors": [],
+      "sizes": [
+        {
+          "hook": null,
+          "eur": 160,
+          "usd": 180,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "Striped Marlin   160 Euros 180 USD"
+        }
+      ],
+      "notes": [],
+      "source_file": "8 FRAMES 2026.pdf",
+      "page": 8,
+      "image": "images/striped-marlin.jpg",
+      "thumb": "images/striped-marlin-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 1303,
+        "height": 977,
+        "source_width": 1303,
+        "source_height": 977,
+        "highlight_clip_pct": 0.0,
+        "chosen_from": "extract"
+      },
+      "colors_listed": false
+    },
+    {
+      "id": "blue-marlin",
+      "category": "FRAMES",
+      "category_id": "frames",
+      "item_type": "frame",
+      "name": "Blue Marlin",
+      "colors": [],
+      "sizes": [
+        {
+          "hook": null,
+          "eur": 160,
+          "usd": 180,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "Blue Marlin   160 Euros 180 USD"
+        }
+      ],
+      "notes": [],
+      "source_file": "8 FRAMES 2026.pdf",
+      "page": 9,
+      "image": "images/blue-marlin.jpg",
+      "thumb": "images/blue-marlin-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 1312,
+        "height": 1125,
+        "source_width": 1312,
+        "source_height": 1125,
+        "highlight_clip_pct": 0.05,
+        "chosen_from": "extract"
+      },
+      "colors_listed": false
+    },
+    {
+      "id": "white-marlin",
+      "category": "FRAMES",
+      "category_id": "frames",
+      "item_type": "frame",
+      "name": "White Marlin",
+      "colors": [],
+      "sizes": [
+        {
+          "hook": null,
+          "eur": 160,
+          "usd": 180,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "White Marlin   160 Euros 180 USD"
+        }
+      ],
+      "notes": [],
+      "source_file": "8 FRAMES 2026.pdf",
+      "page": 10,
+      "image": "images/white-marlin.jpg",
+      "thumb": "images/white-marlin-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 1349,
+        "height": 1012,
+        "source_width": 1349,
+        "source_height": 1012,
+        "highlight_clip_pct": 0.01,
+        "chosen_from": "extract"
+      },
+      "colors_listed": false
+    },
+    {
+      "id": "sail-fish-and-mahi",
+      "category": "FRAMES",
+      "category_id": "frames",
+      "item_type": "frame",
+      "name": "Sail Fish & Mahi",
+      "colors": [],
+      "sizes": [
+        {
+          "hook": null,
+          "eur": 250,
+          "usd": 280,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "Sail Fish & Mahi   250 Euros 280 USD"
+        }
+      ],
+      "notes": [],
+      "source_file": "8 FRAMES 2026.pdf",
+      "page": 11,
+      "image": "images/sail-fish-and-mahi.jpg",
+      "thumb": "images/sail-fish-and-mahi-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 1382,
+        "height": 1037,
+        "source_width": 1382,
+        "source_height": 1037,
+        "highlight_clip_pct": 33.04,
+        "chosen_from": "extract"
+      },
+      "colors_listed": false
+    },
+    {
+      "id": "u-c-jungle-popp",
+      "category": "FW Flies",
+      "category_id": "fw-flies",
+      "item_type": "fly",
+      "name": "U.C. Jungle Popp",
+      "colors": [
+        "Fl. Yellow / White",
+        "Fl. Yellow / Orange",
+        "Fl. Yellow / Chartreuse",
+        "Tiger",
+        "All Black",
+        "Black / Purple",
+        "Black / Orange",
+        "Black / Chartreuse",
+        "Black / Red",
+        "Red / White",
+        "All. White"
+      ],
+      "sizes": [
+        {
+          "hook": "# 2/0",
+          "eur": 18,
+          "usd": 18,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 2/0    18 Euros / 18 USD"
+        },
+        {
+          "hook": "# 4/0",
+          "eur": 20,
+          "usd": 20,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 4/0    20 Euros / 20 USD"
+        },
+        {
+          "hook": "# 6/0",
+          "eur": 25,
+          "usd": 25,
+          "same_as_previous": false,
+          "note": null,
+          "printed": "# 6/0    25 Euros / 25 USD"
+        }
+      ],
+      "notes": [
+        "available on SW Hooks",
+        "Gamakatsu SL12S or Ahrex SA 270"
+      ],
+      "source_file": "9 FW Flies 2026.pdf",
+      "page": 3,
+      "image": "images/u-c-jungle-popp.jpg",
+      "thumb": "images/u-c-jungle-popp-thumb.jpg",
+      "photo_source": "page-render",
+      "photo_quality": "weak-low-res",
+      "photo": {
+        "width": 556,
+        "height": 587,
+        "source_width": 556,
+        "source_height": 587,
+        "highlight_clip_pct": 0.0,
+        "chosen_from": "page-render"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "howy-popp",
+      "category": "FW Flies",
+      "category_id": "fw-flies",
+      "item_type": "fly",
+      "name": "Howy Popp",
+      "colors": [
+        "Fl. Yellow / White",
+        "Fl. Yellow / Orange",
+        "Fl. Yellow / Chartreuse",
+        "Tiger",
+        "All Black",
+        "Black / Purple",
+        "Black / Orange",
+        "Black / Chartreuse",
+        "Black / Red",
+        "Red / White",
+        "All. White"
+      ],
+      "sizes": [
+        {
+          "hook": "# 2/0",
+          "eur": 18,
+          "usd": null,
+          "same_as_previous": false,
+          "note": "USD not shown on this row.",
+          "printed": "# 2/0    18 Euros"
+        },
+        {
+          "hook": "# 4/0",
+          "eur": 20,
+          "usd": null,
+          "same_as_previous": false,
+          "note": "USD not shown on this row.",
+          "printed": "# 4/0    20 Euros"
+        },
+        {
+          "hook": "# 6/0",
+          "eur": 25,
+          "usd": null,
+          "same_as_previous": false,
+          "note": "USD not shown on this row.",
+          "printed": "# 6/0    25 Euros"
+        }
+      ],
+      "notes": [
+        "available on SW Hooks",
+        "Gamakatsu SL12S or Ahrex SA 270"
+      ],
+      "source_file": "9 FW Flies 2026.pdf",
+      "page": 4,
+      "image": "images/howy-popp.jpg",
+      "thumb": "images/howy-popp-thumb.jpg",
+      "photo_source": "page-render",
+      "photo_quality": "weak-low-res",
+      "photo": {
+        "width": 479,
+        "height": 571,
+        "source_width": 479,
+        "source_height": 571,
+        "highlight_clip_pct": 5.38,
+        "chosen_from": "page-render"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "howy-popp-articulated",
+      "category": "FW Flies",
+      "category_id": "fw-flies",
+      "item_type": "fly",
+      "name": "Howy Popp Articulated",
+      "colors": [
+        "Fl. Yellow / White",
+        "Fl. Yellow / Orange",
+        "Fl. Yellow / Chartreuse",
+        "Tiger",
+        "All Black",
+        "Black / Purple",
+        "Black / Orange",
+        "Black / Chartreuse",
+        "Black / Red",
+        "Red / White",
+        "All. White"
+      ],
+      "sizes": [
+        {
+          "hook": "# 2/0",
+          "eur": 18,
+          "usd": null,
+          "same_as_previous": false,
+          "note": "USD not shown on this row.",
+          "printed": "# 2/0    18 Euros"
+        },
+        {
+          "hook": "# 4/0",
+          "eur": 20,
+          "usd": null,
+          "same_as_previous": false,
+          "note": "USD not shown on this row.",
+          "printed": "# 4/0    20 Euros"
+        },
+        {
+          "hook": "# 6/0",
+          "eur": 25,
+          "usd": null,
+          "same_as_previous": false,
+          "note": "USD not shown on this row.",
+          "printed": "# 6/0    25 Euros"
+        }
+      ],
+      "notes": [
+        "available on SW Hooks",
+        "Gamakatsu SL12S or Ahrex SA 270"
+      ],
+      "source_file": "9 FW Flies 2026.pdf",
+      "page": 5,
+      "image": "images/howy-popp-articulated.jpg",
+      "thumb": "images/howy-popp-articulated-thumb.jpg",
+      "photo_source": "page-render",
+      "photo_quality": "weak-low-res",
+      "photo": {
+        "width": 464,
+        "height": 584,
+        "source_width": 464,
+        "source_height": 584,
+        "highlight_clip_pct": 33.84,
+        "chosen_from": "page-render"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "jig",
+      "category": "FW Flies",
+      "category_id": "fw-flies",
+      "item_type": "fly",
+      "name": "Jig",
+      "colors": [
+        "FL. Yellow / White",
+        "Fl. Yellow / Orange",
+        "Chartreuse / Orange",
+        "Tiger",
+        "All Black",
+        "Black / Purple",
+        "Black / Orange",
+        "Black / Chartreuse",
+        "Black / Fl. Yellow",
+        "Black / Red",
+        "Red / White",
+        "All. White"
+      ],
+      "sizes": [
+        {
+          "hook": "# 2/0",
+          "eur": 18,
+          "usd": null,
+          "same_as_previous": false,
+          "note": "USD not shown on this row.",
+          "printed": "# 2/0    18 Euros"
+        },
+        {
+          "hook": "# 4/0",
+          "eur": 20,
+          "usd": null,
+          "same_as_previous": false,
+          "note": "USD not shown on this row.",
+          "printed": "# 4/0    20 Euros"
+        },
+        {
+          "hook": "# 6/0",
+          "eur": 25,
+          "usd": null,
+          "same_as_previous": false,
+          "note": "USD not shown on this row.",
+          "printed": "# 6/0    25 Euros"
+        }
+      ],
+      "notes": [],
+      "source_file": "9 FW Flies 2026.pdf",
+      "page": 6,
+      "image": "images/jig.jpg",
+      "thumb": "images/jig-thumb.jpg",
+      "photo_source": "page-render",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 647,
+        "height": 496,
+        "source_width": 647,
+        "source_height": 496,
+        "highlight_clip_pct": 49.35,
+        "chosen_from": "page-render"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "andino",
+      "category": "FW Flies",
+      "category_id": "fw-flies",
+      "item_type": "fly",
+      "name": "Andino",
+      "colors": [
+        "Fl. Yellow / White",
+        "Fl. Yellow / Orange",
+        "Fl. Yellow / Chartreuse",
+        "Tiger",
+        "All Black",
+        "Black / Purple",
+        "Black / Orange",
+        "Black / Chartreuse",
+        "Black / Red",
+        "Red / White"
+      ],
+      "sizes": [
+        {
+          "hook": "# 3/0",
+          "eur": 18,
+          "usd": null,
+          "same_as_previous": false,
+          "note": "USD not shown on this row.",
+          "printed": "# 3/0    18 Euros"
+        },
+        {
+          "hook": "# 4/0",
+          "eur": 18,
+          "usd": null,
+          "same_as_previous": false,
+          "note": "USD not shown on this row.",
+          "printed": "# 4/0    18 Euros"
+        }
+      ],
+      "notes": [
+        "a"
+      ],
+      "source_file": "9 FW Flies 2026.pdf",
+      "page": 7,
+      "image": "images/andino.jpg",
+      "thumb": "images/andino-thumb.jpg",
+      "photo_source": "page-render",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 616,
+        "height": 467,
+        "source_width": 616,
+        "source_height": 467,
+        "highlight_clip_pct": 0.0,
+        "chosen_from": "page-render"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "andino-wiggle-tail",
+      "category": "FW Flies",
+      "category_id": "fw-flies",
+      "item_type": "fly",
+      "name": "Andino Wiggle Tail",
+      "colors": [
+        "Fl. Yellow / White",
+        "Fl. Yellow / Orange",
+        "Fl. Yellow / Chartreuse",
+        "Chartreuse / Orange",
+        "All Black",
+        "Black / Purple",
+        "Black / Orange",
+        "Black / Chartreuse",
+        "Black / Fl. Yellow",
+        "Black / Red",
+        "Red / White",
+        "All. White",
+        "Olive / Orange"
+      ],
+      "sizes": [
+        {
+          "hook": "# 4/0",
+          "eur": 18,
+          "usd": null,
+          "same_as_previous": false,
+          "note": "USD not shown on this row.",
+          "printed": "# 4/0    18 Euros"
+        },
+        {
+          "hook": "# 6/0",
+          "eur": 18,
+          "usd": null,
+          "same_as_previous": false,
+          "note": "USD not shown on this row.",
+          "printed": "# 6/0    18 Euros"
+        },
+        {
+          "hook": "# 8/0",
+          "eur": 20,
+          "usd": null,
+          "same_as_previous": false,
+          "note": "USD not shown on this row.",
+          "printed": "# 8/0    20 Euros"
+        }
+      ],
+      "notes": [],
+      "source_file": "9 FW Flies 2026.pdf",
+      "page": 8,
+      "image": "images/andino-wiggle-tail.jpg",
+      "thumb": "images/andino-wiggle-tail-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 511,
+        "height": 681,
+        "source_width": 511,
+        "source_height": 681,
+        "highlight_clip_pct": 0.0,
+        "chosen_from": "extract"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "fd-jungle",
+      "category": "FW Flies",
+      "category_id": "fw-flies",
+      "item_type": "fly",
+      "name": "FD Jungle",
+      "colors": [
+        "Fl. Yellow / White",
+        "Fl. Yellow / Orange",
+        "Fl. Yellow / Chartreuse",
+        "Tiger",
+        "All Black",
+        "Black / Purple",
+        "Black / Orange",
+        "Black / Chartreuse",
+        "Black / Red",
+        "Red / White",
+        "Blue / Chart. / Orange",
+        "Olive / Orange"
+      ],
+      "sizes": [
+        {
+          "hook": "# 3/0",
+          "eur": 18,
+          "usd": null,
+          "same_as_previous": false,
+          "note": "USD not shown on this row.",
+          "printed": "# 3/0       18 Euros"
+        },
+        {
+          "hook": "# 4/0",
+          "eur": 18,
+          "usd": null,
+          "same_as_previous": false,
+          "note": "USD not shown on this row.",
+          "printed": "# 4/0       18 Euros"
+        },
+        {
+          "hook": "# 6/0",
+          "eur": 20,
+          "usd": null,
+          "same_as_previous": false,
+          "note": "USD not shown on this row.",
+          "printed": "# 6/0       20 Euros"
+        }
+      ],
+      "notes": [],
+      "source_file": "9 FW Flies 2026.pdf",
+      "page": 9,
+      "image": "images/fd-jungle.jpg",
+      "thumb": "images/fd-jungle-thumb.jpg",
+      "photo_source": "extract",
+      "photo_quality": "weak-low-res",
+      "photo": {
+        "width": 505,
+        "height": 379,
+        "source_width": 505,
+        "source_height": 379,
+        "highlight_clip_pct": 0.04,
+        "chosen_from": "extract"
+      },
+      "colors_listed": true
+    },
+    {
+      "id": "n-and-b-arapaima",
+      "category": "FW Flies",
+      "category_id": "fw-flies",
+      "item_type": "fly",
+      "name": "N&B Arapaima",
+      "colors": [
+        "White / Red",
+        "Chartreuse / White",
+        "Chartreuse / Fl. Yellow",
+        "Red / White",
+        "All Black",
+        "Black / Yellow / orange",
+        "Black / Red",
+        "Black / Purple",
+        "Blue / Yellow / Orange",
+        "Yellow / White"
+      ],
+      "sizes": [
+        {
+          "hook": "# 4/0",
+          "eur": 30,
+          "usd": null,
+          "same_as_previous": false,
+          "note": "USD not shown on this row (word order 'Euros N').",
+          "printed": "# 4/0     Euros 30"
+        },
+        {
+          "hook": "# 6/0",
+          "eur": 30,
+          "usd": null,
+          "same_as_previous": false,
+          "note": "USD not shown on this row (word order 'Euros N').",
+          "printed": "# 6/0     Euros 30"
+        },
+        {
+          "hook": "# 8/0",
+          "eur": 35,
+          "usd": null,
+          "same_as_previous": false,
+          "note": "USD not shown on this row (word order 'Euros N').",
+          "printed": "# 8/0     Euros 35"
+        }
+      ],
+      "notes": [],
+      "source_file": "9 FW Flies 2026.pdf",
+      "page": 10,
+      "image": "images/n-and-b-arapaima.jpg",
+      "thumb": "images/n-and-b-arapaima-thumb.jpg",
+      "photo_source": "page-render",
+      "photo_quality": "ok",
+      "photo": {
+        "width": 495,
+        "height": 661,
+        "source_width": 495,
+        "source_height": 661,
+        "highlight_clip_pct": 0.0,
+        "chosen_from": "page-render"
+      },
+      "colors_listed": true
+    }
+  ]
+}
